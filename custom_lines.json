@@ -1,0 +1,10 @@
+{
+  "_说明": "把你想要的台词填进下面的数组（一行一句），保存后重启覆盖层生效。不要删掉字段名。",
+  "normal_chat": [],
+  "normal_meme": [],
+  "normal_rage": [],
+  "war_soldier": [],
+  "war_leader": [],
+  "war_hq": [],
+  "war_squad": []
+}

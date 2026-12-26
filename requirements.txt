@@ -1,0 +1,4 @@
+pillow
+winsdk
+pypinyin
+numpy

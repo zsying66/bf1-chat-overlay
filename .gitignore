@@ -1,0 +1,35 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration, backups and secrets
+config.local.json
+.env
+.backups/
+
+# Runtime state and logs
+*.log
+*.pid
+*.db
+*.sqlite
+*.sqlite3
+runtime_events.txt
+side_debug.txt
+roster_status.json
+roster_corpus_usage.json
+
+# Debug screenshots / OCR captures
+side_*.png
+loading_ocr.png
+debug_*.png
+
+# Bundled runtime is not part of the source repository
+runtime/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
